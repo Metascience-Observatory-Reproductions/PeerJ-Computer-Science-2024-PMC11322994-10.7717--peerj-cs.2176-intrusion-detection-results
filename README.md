@@ -375,10 +375,9 @@ From `python checks.py`:
   columns, the train and test times included, in 19 files under `screen/`) was screened with
   `rngdetect screen` against every generator and seed of its main index. The 1,785 sequences tested
   (the columns plus their sorted and trend forms) gave no match (`screen/out/`).
-- **Figure bars that equal no column of their own.** Figure 12 (9 bars), Figure 11a (5) and Figure 10a (1)
-  plot values other than the mean of the column the legend and axis name (see "Figures 6-8 and 10-15
-  compared"). Thirteen of these 15 equal the mean of another column of the same workbook. Figure 10a's RF
-  SPIO bar and Figure 12's RF SPIO bar equal no workbook column.
+- **Figure bars that equal no column of their own.** These are 15 comparison bars in Figures 10a, 11a
+  and 12 (see the figure comparison above). Two of them, the RF SPIO bars of Figures 10a and 12, equal no
+  workbook column at all.
 - **Fitness.** Equation 8 defines fitness as (1 + λ·Num_SF)/(TPR + 1 − FPR). With the SABPIO feature
   counts in the supplement's code, the λ implied by each row varies within every SABPIO sheet half (for
   example 0.008669 to 0.091820 in UNSW-NB15 RF; check 7), so the fitness columns are not this formula
